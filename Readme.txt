@@ -15,3 +15,18 @@
    15  nano Background.txt
    16  nano Test.py
    17  history
+   18  nano Readme.txt
+   19  git add .
+   20  git commit -m "Master"
+   21  git checkout -b Mabale_B1
+   22  nano Profile.txt
+   23  history
+   24  nano Readme.txt
+   25  nano Readme.txt
+   26  git add .
+   27  git commit -m "B1 commit with ammends"
+   28  git switch master
+   29  git checkout -b Mabale_B2
+   30  nano Education.txt
+   31  history
+

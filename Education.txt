@@ -2,3 +2,7 @@ Elementary School: Calamba Elementary School
 Year Graduated: 2016-2017
 High School: National High School
 Year Graduated: 2022-2023
+
+College: CEIT
+Program:BSIT
+Year Level:3rd Year
