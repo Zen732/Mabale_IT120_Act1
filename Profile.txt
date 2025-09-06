@@ -5,3 +5,12 @@ Gender: Cisgender
 Age: 20
 Birthday: October 21, 2004
 Contacts: 09762551136
+
+
+
+Birth of Place: Cabadbaran City
+Religion: Roman Catholic
+Father's Name: Primitivo Mabale Jr.
+Occupation: Farmer
+Mother's Name: Myrna Mabale
+Occupation: OFW
